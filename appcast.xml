@@ -3,6 +3,15 @@
   <channel>
     <title>TimeBot Jr.</title>
     <item>
+      <title>TimeBot Jr. 0.4.17</title>
+      <pubDate>Sun, 29 Nov 2026 21:16:43 -0500</pubDate>
+      <sparkle:version>202611292113</sparkle:version>
+      <sparkle:shortVersionString>0.4.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>On a new ticket, you can assign it to someone else. Click &quot;Assign to someone else&quot; at the top of the form.</li><li>When picking a ticket to book time on, click View to read it first. Your hours and note stay where they are.</li><li>Each ticket has a refresh arrow at the top. Click it to pick up changes made in ConnectWise.</li><li>If you book billable time with no note, the app asks before saving.</li><li>There are badges for good time habits, like booking the same day. They&#x27;re off until you turn them on in Settings, and only you can see them.</li><li>There&#x27;s a new theme called South Street. Pick it in Settings.</li><li>My numbers now counts time ConnectWise doesn&#x27;t show the app, so your week&#x27;s total matches your timesheet.</li><li>For managers: Team has a filter under the week (Everyone, Consultants, Management, Office).</li></ul>]]></description>
+      <enclosure url="https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/mac-0.4.17-202611292113/TimeBot-Jr-0.4.17.zip" type="application/octet-stream" sparkle:edSignature="VgEjk6P+x6vgRaHODL1uZmcvnGy2J0yOQSdVwMxuU3ZV334nS1KNEhsO55IDX9hBKfdZH4GfaalcRuQ5ro+fAw==" length="9657760" />
+    </item>
+    <item>
       <title>TimeBot Jr. 0.4.16</title>
       <pubDate>Mon, 23 Nov 2026 21:04:36 -0500</pubDate>
       <sparkle:version>202611232102</sparkle:version>
