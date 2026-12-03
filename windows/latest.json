@@ -1,11 +1,11 @@
 {
-  "version": "0.4.17",
-  "notes": "\u2022 My time can show your whole week. Click Whole week under the calendar to see every entry from Monday to Sunday in one list. Click a day to see just that day.\n\u2022 Office holidays say so on My time. Thanksgiving shows \"holiday\" in the calendar and \"Office closed\" when you click it.\n\u2022 The day after Thanksgiving is a regular workday again, so your numbers for that week count it.\n\u2022 For managers: Josh is no longer listed under Consultants on Team. He's still under Management.",
-  "pub_date": "2026-12-03T15:36:40Z",
+  "version": "0.4.18",
+  "notes": "\u2022 For managers: on Team, office holidays now count in each person's hours. They show as a purple Holiday piece in the bar and in the total, so Thanksgiving week reads 40.\n\u2022 For managers: if someone booked a holiday as internal time, Team shows it as the holiday too, so it isn't counted twice.\n\u2022 For managers: a new \"Full 40 hrs\" switch on Team shows this week's percent out of a full 40 hours, without taking time off out first. Colors and averages don't change.",
+  "pub_date": "2026-12-03T18:31:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRVB1ZFV0S0N5UFdiZkdsMXErczJjWWVRdzEyUkhqVGFGSklWNjc2a2VCcVVlOUp2YmwrOUtrU2F6L0dabEdvTlB1RFdRcUdPOW5LbytNMkk5a0FOakJXOUN2SlN3ZVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyMTk1CWZpbGU6VGltZUJvdC1Kci0wLjQuMTctV2luZG93cy1zZXR1cC5leGUKaXFxc2tLTlZEYlhnZXdrL0d6NHJFUlRJRnRXS3F2NzdobTdRVzdhZ2I5VHhjZ2VRZGk4Q21EVkM1K215ZXczdyttSDhxQXlZUUtBOWlVSUc0UTdKQmc9PQo=",
-      "url": "https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/windows-0.4.17/TimeBot-Jr-0.4.17-Windows-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRVB1ZFV0S0N5UGFKa1BGVWtOK3pHNGZwWXhHbjA0NjFEZEtmdi9PM01NRGpoYjZBVHdPUFI3ZWZEY1NtQmNDTlFtQ2RkR2c2bmZHS3p3dmlDYVB1ZFhZbUphTXBlQVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIyNjkwCWZpbGU6VGltZUJvdC1Kci0wLjQuMTgtV2luZG93cy1zZXR1cC5leGUKVkMxb2FKVmpSZ2ViaXlXVTgzRzZoNDFROGg1c1ptSldDUmtjb3RTOGtuZWhZcXhQaEhCK2YwcWFzWEJyMEZYalF6UFhyakM4cWlNVEMvT0xFWkFVQmc9PQo=",
+      "url": "https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/windows-0.4.18/TimeBot-Jr-0.4.18-Windows-setup.exe"
     }
   }
 }
