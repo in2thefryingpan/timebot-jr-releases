@@ -3,6 +3,15 @@
   <channel>
     <title>TimeBot Jr.</title>
     <item>
+      <title>TimeBot Jr. 0.4.19</title>
+      <pubDate>Thu, 03 Dec 2026 10:50:56 -0500</pubDate>
+      <sparkle:version>202612031048</sparkle:version>
+      <sparkle:shortVersionString>0.4.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>For managers: on Team, office holidays now count in each person&#x27;s hours. They show as a purple Holiday piece in the bar and in the total, so Thanksgiving week reads 40.</li><li>For managers: if someone booked a holiday as internal time, Team shows it as the holiday too, so it isn&#x27;t counted twice.</li><li>For managers: a new &quot;Full 40 hrs&quot; switch on Team shows this week&#x27;s percent out of a full 40 hours, without taking time off out first. Colors and averages don&#x27;t change.</li></ul>]]></description>
+      <enclosure url="https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/mac-0.4.19-202612031048/TimeBot-Jr-0.4.19.zip" type="application/octet-stream" sparkle:edSignature="PGy7RA7GMnbh+6ONN3AK1TgZyxS3kSctfhX6oNhCN/YqBEMeTSc+NwQS3gk87XBg2qumKiFEq7HRTZwAe+X4Cw==" length="9720570" />
+    </item>
+    <item>
       <title>TimeBot Jr. 0.4.18</title>
       <pubDate>Thu, 03 Dec 2026 10:27:55 -0500</pubDate>
       <sparkle:version>202612031024</sparkle:version>
