@@ -3,6 +3,15 @@
   <channel>
     <title>TimeBot Jr.</title>
     <item>
+      <title>TimeBot Jr. 0.4.18</title>
+      <pubDate>Thu, 03 Dec 2026 10:27:55 -0500</pubDate>
+      <sparkle:version>202612031024</sparkle:version>
+      <sparkle:shortVersionString>0.4.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>My time can show your whole week. Click Whole week under the calendar to see every entry from Monday to Sunday in one list. Click a day to see just that day.</li><li>Office holidays say so on My time. Thanksgiving shows &quot;holiday&quot; in the calendar and &quot;Office closed&quot; when you click it.</li><li>The day after Thanksgiving is a regular workday again, so your numbers for that week count it.</li><li>For managers: on Team, when you click a day in someone&#x27;s calendar, &quot;Show the whole week&quot; takes you back to their week.</li><li>For managers: Josh is no longer listed under Consultants on Team. He&#x27;s still under Management.</li></ul>]]></description>
+      <enclosure url="https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/mac-0.4.18-202612031024/TimeBot-Jr-0.4.18.zip" type="application/octet-stream" sparkle:edSignature="ax3cyOywPP/BSge8tNb2CCD+UAHb52/1cUGG488tYtx9WYY4AJMi7yWrz3SnAljcEStHi2e0yXWCO1VF98yJDQ==" length="9708309" />
+    </item>
+    <item>
       <title>TimeBot Jr. 0.4.17</title>
       <pubDate>Sun, 29 Nov 2026 21:16:43 -0500</pubDate>
       <sparkle:version>202611292113</sparkle:version>
