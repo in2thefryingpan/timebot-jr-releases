@@ -3,6 +3,15 @@
   <channel>
     <title>TimeBot Jr.</title>
     <item>
+      <title>TimeBot Jr. 0.4.21</title>
+      <pubDate>Tue, 08 Dec 2026 19:26:29 -0500</pubDate>
+      <sparkle:version>202612081924</sparkle:version>
+      <sparkle:shortVersionString>0.4.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Search no longer shuffles under your mouse.</b> Recently opened stays in place while you click through it, so you get the ticket you clicked.</li><li>With Open only on, Recently opened leaves out closed tickets.</li></ul>]]></description>
+      <enclosure url="https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/mac-0.4.21-202612081924/TimeBot-Jr-0.4.21.zip" type="application/octet-stream" sparkle:edSignature="kd8CbeiZ69+fvsPMoFKXa0C+2WezxEg4h/Hdr7ofg1qN2xZGSE7pt2lNa2vsJA40H0PsigYr5JAUcQdElynLBw==" length="9945214" />
+    </item>
+    <item>
       <title>TimeBot Jr. 0.4.20</title>
       <pubDate>Tue, 08 Dec 2026 08:23:29 -0500</pubDate>
       <sparkle:version>202612080821</sparkle:version>
