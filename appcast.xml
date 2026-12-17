@@ -3,6 +3,15 @@
   <channel>
     <title>TimeBot Jr.</title>
     <item>
+      <title>TimeBot Jr. 0.4.23</title>
+      <pubDate>Thu, 17 Dec 2026 15:33:03 -0500</pubDate>
+      <sparkle:version>202612171529</sparkle:version>
+      <sparkle:shortVersionString>0.4.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Cleanup now works in steps, biggest wins first.</b> Alerts on the same device merge into the newest one. Old alerts and old tickets close one client at a time. Whatever&#x27;s left comes up one at a time.</li><li><b>A Back button at the top of the sidebar takes you to where you just were.</b> Screens remember where you left them, so a mis-click is easy to undo.</li><li>Managers can pick whose tickets to clean up, so you can sit down with someone and clear their pile together.</li></ul>]]></description>
+      <enclosure url="https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/mac-0.4.23-202612171529/TimeBot-Jr-0.4.23.zip" type="application/octet-stream" sparkle:edSignature="TKfswmkN42/HVAk/iIVy4xUafWvGJKhxe63OpTeaXTng5Jtt/gD5buYrFS6wUXbnpH3CyPC+u2biZ/B+TdllBQ==" length="10258020" />
+    </item>
+    <item>
       <title>TimeBot Jr. 0.4.22</title>
       <pubDate>Thu, 17 Dec 2026 14:54:34 -0500</pubDate>
       <sparkle:version>202612171451</sparkle:version>
