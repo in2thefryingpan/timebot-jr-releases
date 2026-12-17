@@ -3,6 +3,15 @@
   <channel>
     <title>TimeBot Jr.</title>
     <item>
+      <title>TimeBot Jr. 0.4.22</title>
+      <pubDate>Thu, 17 Dec 2026 14:54:34 -0500</pubDate>
+      <sparkle:version>202612171451</sparkle:version>
+      <sparkle:shortVersionString>0.4.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Edit a ticket&#x27;s title and description.</b> Open a ticket and click Edit title and description under it. Your change saves straight to ConnectWise.</li><li><b>Typos get a pop-up before you save.</b> If a note has a word that looks misspelled, &quot;Check spelling first?&quot; shows it. Click Fix it to go back to the note, or Save anyway.</li><li>Team no longer shows someone as Not submitted for a week they did submit.</li></ul>]]></description>
+      <enclosure url="https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/mac-0.4.22-202612171451/TimeBot-Jr-0.4.22.zip" type="application/octet-stream" sparkle:edSignature="MiRksoO3ro5iWumav+QIq2qXssV3dzhnYkAzmwWPyQl14GsrANnRpCRlSnIVEyQkf30Hwc7FKQwApEhIYL04Bw==" length="10014583" />
+    </item>
+    <item>
       <title>TimeBot Jr. 0.4.21</title>
       <pubDate>Tue, 08 Dec 2026 19:26:29 -0500</pubDate>
       <sparkle:version>202612081924</sparkle:version>
