@@ -1,11 +1,11 @@
 {
-  "version": "0.4.22",
-  "notes": "\u2022 Cleanup now works in steps, biggest wins first. Alerts on the same device merge into the newest one. Old alerts and old tickets close one client at a time. Whatever's left comes up one at a time.\n\u2022 A Back button at the top of the sidebar takes you to where you just were. Screens remember where you left them, so a mis-click is easy to undo.\n\u2022 Managers can pick whose tickets to clean up, so you can sit down with someone and clear their pile together.",
-  "pub_date": "2026-12-17T20:37:39Z",
+  "version": "0.4.23",
+  "notes": "\u2022 Failed backups, low disk space, active threats and devices that dropped off now stay out of Cleanup's Merge all and Close all for 30 days. They show at the top under \"Check these yourself\".\n\u2022 Cleanup no longer tries to merge alerts that sit on different boards.\n\u2022 Cleanup's wording is plainer, and a ticket you close from its menu leaves the list right away.",
+  "pub_date": "2026-12-17T20:58:21Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRVB1ZFV0S0N5UGRzWWkzTGJnSW1yaWx1NkUvUEp3bnJsYm15TnhjSjdHRTNsOG1qZFM0MUlMTUdWcGw2ZktXbk5vYXJWekdNUTBSdFpITU8xNFU2Mk1HdHQ1MWpGekFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM5ODU0CWZpbGU6VGltZUJvdC1Kci0wLjQuMjItV2luZG93cy1zZXR1cC5leGUKZlUrWXVwcmthQytBczZpR3dra2o1S0dmQks3RCtNbytkK25ELzl3L3E4bTI5b3NVYUNsbG9KZE9uSkRhTWU1amJJa2tpVmQ5L0xOZDYxdmVIbm5NQnc9PQo=",
-      "url": "https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/windows-0.4.22/TimeBot-Jr-0.4.22-Windows-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRVB1ZFV0S0N5UFNybGpoemZ5U2lmZ3VUMVFwVjNjK3FtaFdJU1F6N0srTlB3eVM0QkJEMVBRTmpFRkwrWkVsczc0TVpVQklCbDdLeWNQa1d6ODBGYVhBNThrZkx5Y0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQxMDk3CWZpbGU6VGltZUJvdC1Kci0wLjQuMjMtV2luZG93cy1zZXR1cC5leGUKWjJpclhramh5RU5sYWlWQVRyK2trWHE0ZEptVGtaYWcwZS9Hd3NhMHgwbEJVTU04QUtvSG81ZmdESU9aaGoxcFVhYjhoMUwxbEhwbFljRE56aW0wQXc9PQo=",
+      "url": "https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/windows-0.4.23/TimeBot-Jr-0.4.23-Windows-setup.exe"
     }
   }
 }
