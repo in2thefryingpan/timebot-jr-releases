@@ -1,11 +1,11 @@
 {
-  "version": "0.4.20",
-  "notes": "\u2022 Search no longer shuffles under your mouse. Recently opened stays in place while you click through it, so you get the ticket you clicked.\n\u2022 With Open only on, Recently opened leaves out closed tickets.",
-  "pub_date": "2026-12-09T00:33:21Z",
+  "version": "0.4.21",
+  "notes": "\u2022 Edit a ticket's title and description. Open a ticket and click Edit title and description under it. Your change saves straight to ConnectWise.\n\u2022 Typos get a pop-up before you save. If a note has a word that looks misspelled, \"Check spelling first?\" shows it. Click Fix it to go back to the note, or Save anyway.\n\u2022 Team no longer shows someone as Not submitted for a week they did submit.",
+  "pub_date": "2026-12-17T19:54:40Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRVB1ZFV0S0N5UFNUZWEwakU5L3ZSc3ZUVjk0VlVwRFo1ZFBoWXJpY0hUc3hMRm5BK1hCc1RhcGxhcm9nSDVSeFJlYU90L3Z6bmpjVGg5RnI5VHRkL3VnazJRbXpIcHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc2Mzk2CWZpbGU6VGltZUJvdC1Kci0wLjQuMjAtV2luZG93cy1zZXR1cC5leGUKc2pMRmlFeW9ZVStGSzMxZlBUNDNNMkZlS2kvTlprKysxRWl6c2Z6Rno2Z2ZmUDg0KzRHMUNuRzhYbnBtTVU4Wk12d3pJV1dCcWVsS1RKRmVpeW1ZQVE9PQo=",
-      "url": "https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/windows-0.4.20/TimeBot-Jr-0.4.20-Windows-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRVB1ZFV0S0N5UFlrL3pDWjkvMFY2TERVWUNDcis5ZXVhc0JXQVBzYTJYZkErMm5TbnhEMXdEU0IwOXRwVXdqbmdvMzBKMGdSRjVIOEJ6NWhPWGttSy84MW1nbU5yQVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM3Mjc1CWZpbGU6VGltZUJvdC1Kci0wLjQuMjEtV2luZG93cy1zZXR1cC5leGUKeW5wb0dxaWx5STlBMFdEV3ZKeXUxRkJBWmFjL1IvRDQwY01LVkRReng3R2JvbVRoY1RBSEFwQ0tkYk5uRzZlU2hwZWZvenVTSFJIWjhVVVdubFdGQ1E9PQo=",
+      "url": "https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/windows-0.4.21/TimeBot-Jr-0.4.21-Windows-setup.exe"
     }
   }
 }
