@@ -3,6 +3,15 @@
   <channel>
     <title>TimeBot Jr.</title>
     <item>
+      <title>TimeBot Jr. 0.4.24</title>
+      <pubDate>Thu, 17 Dec 2026 15:55:29 -0500</pubDate>
+      <sparkle:version>202612171552</sparkle:version>
+      <sparkle:shortVersionString>0.4.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Failed backups, low disk space, active threats and devices that dropped off now stay out of Cleanup&#x27;s Merge all and Close all for 30 days. They show at the top under &quot;Check these yourself&quot;.</li><li>Cleanup no longer tries to merge alerts that sit on different boards.</li><li>Cleanup&#x27;s wording is plainer, and a ticket you close from its menu leaves the list right away.</li></ul>]]></description>
+      <enclosure url="https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/mac-0.4.24-202612171552/TimeBot-Jr-0.4.24.zip" type="application/octet-stream" sparkle:edSignature="Ox/q5CvC3O1Q64RQQdxKU8Wo04Vxl5RBmzo+eLUv+Cwpep3O4SSHpoYLXmbJip+Y/GNN/P8aIGDYg/IvMyT5BQ==" length="10289476" />
+    </item>
+    <item>
       <title>TimeBot Jr. 0.4.23</title>
       <pubDate>Thu, 17 Dec 2026 15:33:03 -0500</pubDate>
       <sparkle:version>202612171529</sparkle:version>
