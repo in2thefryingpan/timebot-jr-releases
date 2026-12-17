@@ -1,11 +1,11 @@
 {
-  "version": "0.4.21",
-  "notes": "\u2022 Edit a ticket's title and description. Open a ticket and click Edit title and description under it. Your change saves straight to ConnectWise.\n\u2022 Typos get a pop-up before you save. If a note has a word that looks misspelled, \"Check spelling first?\" shows it. Click Fix it to go back to the note, or Save anyway.\n\u2022 Team no longer shows someone as Not submitted for a week they did submit.",
-  "pub_date": "2026-12-17T19:54:40Z",
+  "version": "0.4.22",
+  "notes": "\u2022 Cleanup now works in steps, biggest wins first. Alerts on the same device merge into the newest one. Old alerts and old tickets close one client at a time. Whatever's left comes up one at a time.\n\u2022 A Back button at the top of the sidebar takes you to where you just were. Screens remember where you left them, so a mis-click is easy to undo.\n\u2022 Managers can pick whose tickets to clean up, so you can sit down with someone and clear their pile together.",
+  "pub_date": "2026-12-17T20:37:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRVB1ZFV0S0N5UFlrL3pDWjkvMFY2TERVWUNDcis5ZXVhc0JXQVBzYTJYZkErMm5TbnhEMXdEU0IwOXRwVXdqbmdvMzBKMGdSRjVIOEJ6NWhPWGttSy84MW1nbU5yQVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM3Mjc1CWZpbGU6VGltZUJvdC1Kci0wLjQuMjEtV2luZG93cy1zZXR1cC5leGUKeW5wb0dxaWx5STlBMFdEV3ZKeXUxRkJBWmFjL1IvRDQwY01LVkRReng3R2JvbVRoY1RBSEFwQ0tkYk5uRzZlU2hwZWZvenVTSFJIWjhVVVdubFdGQ1E9PQo=",
-      "url": "https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/windows-0.4.21/TimeBot-Jr-0.4.21-Windows-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRVB1ZFV0S0N5UGRzWWkzTGJnSW1yaWx1NkUvUEp3bnJsYm15TnhjSjdHRTNsOG1qZFM0MUlMTUdWcGw2ZktXbk5vYXJWekdNUTBSdFpITU8xNFU2Mk1HdHQ1MWpGekFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM5ODU0CWZpbGU6VGltZUJvdC1Kci0wLjQuMjItV2luZG93cy1zZXR1cC5leGUKZlUrWXVwcmthQytBczZpR3dra2o1S0dmQks3RCtNbytkK25ELzl3L3E4bTI5b3NVYUNsbG9KZE9uSkRhTWU1amJJa2tpVmQ5L0xOZDYxdmVIbm5NQnc9PQo=",
+      "url": "https://github.com/in2thefryingpan/timebot-jr-releases/releases/download/windows-0.4.22/TimeBot-Jr-0.4.22-Windows-setup.exe"
     }
   }
 }
